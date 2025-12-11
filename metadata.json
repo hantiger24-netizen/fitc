@@ -1,0 +1,7 @@
+{
+  "name": "FitChecker",
+  "description": "AI 기반 가상 피팅룸 및 스타일 어시스턴트. 사진과 옷을 업로드하여 즉각적인 핏 분석과 스타일 매칭을 받아보세요.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
